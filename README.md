@@ -15,13 +15,24 @@ Assess the cybersecurity of any vendor from public evidence, weigh it by what th
 - **Comply:** DORA register of information that mirrors the official templates of Implementing Regulation (EU) 2024/2956, plus references to NIS2, GDPR, ISO/IEC 27001, ISO/IEC 42001 and the EU AI Act.
 - **Explain:** three reports for three audiences (executive, technical, procurement), in English and French, built to EN 301 549 / WCAG 2.1 AA.
 
-## Documentation
-
-[Project documentation (PDF)](docs/GeoThreatLens_Project_Documentation.pdf): design, methodology, security, accessibility and quality assurance.
-
 ## Download
 
-Installers for Windows, macOS and Linux are published on the [Releases](../../releases) page from version 1.0, each with checksums, a Sigstore signature and a software bill of materials (SBOM).
+Get the latest version from the **[Releases](../../releases/latest)** page. No Python or other software needed.
+
+| Computer | File | Requirement |
+|---|---|---|
+| Windows | `GeoThreatLens-<version>-windows-x64-setup.exe` | Windows 10 or 11, 64-bit |
+| macOS | `GeoThreatLens-<version>-macos-arm64.dmg` | macOS 13 or newer, Apple silicon (M1 or newer) |
+| Linux | `GeoThreatLens-<version>-linux-x86_64.tar.gz` | 64-bit, Ubuntu 22.04 / Debian 12 / Fedora 36 or newer |
+
+Installation takes about 3 to 5 minutes on Windows and macOS, 2 to 3 minutes on Linux. The installers are not yet code-signed, so Windows and macOS show a warning the first time; the guide shows how to open the app safely.
+
+**Step-by-step guide with screenshots:** [Getting started (English)](docs/GeoThreatLens_Getting_Started.pdf) · [Guide de démarrage (français)](docs/GeoThreatLens_Guide_de_demarrage.pdf)
+
+## Documentation
+
+- [Project documentation (PDF)](docs/GeoThreatLens_Project_Documentation.pdf): design, methodology, security, accessibility and quality assurance.
+- [Changelog](CHANGELOG.md): what changed in each version.
 
 ### Verify your download
 
